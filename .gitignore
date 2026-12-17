@@ -1,0 +1,156 @@
+# =============================================================
+#  .gitignore — PageHorsCadre (site statique HTML / CSS / JS)
+#  Les fichiers du site (index.html, css/, js/, img/*.jpg)
+#  restent suivis. Tout le reste ci-dessous est exclu.
+# =============================================================
+
+# ---------- Secrets & identifiants ----------
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+secrets.*
+secret.*
+credentials*.json
+service-account*.json
+*-credentials.json
+config.local.*
+.netrc
+.npmrc
+.htpasswd
+
+# ---------- Fichiers sources lourds (graphisme / maquettes) ----------
+*.psd
+*.psb
+*.ai
+*.indd
+*.idml
+*.xcf
+*.sketch
+*.fig
+*.afdesign
+*.afphoto
+*.afpub
+*.kra
+*.cr2
+*.cr3
+*.nef
+*.arw
+*.dng
+*.raw
+*.tif
+*.tiff
+*.heic
+
+# Dossiers de travail éventuels (originaux non optimisés)
+originaux/
+originals/
+sources/
+raw/
+_brouillons/
+
+# ---------- Vidéo / audio ----------
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.m4v
+*.wav
+*.aiff
+*.flac
+
+# ---------- Livres, manuscrits et documents de travail ----------
+# (évite de publier le manuscrit ou des fichiers éditeur)
+*.epub
+*.mobi
+*.azw
+*.azw3
+*.kpf
+*.docx
+*.doc
+*.odt
+*.pages
+*.pdf
+
+# ---------- Archives & exports ----------
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.iso
+*.dmg
+
+# ---------- Dépendances & builds (si un outil est ajouté plus tard) ----------
+node_modules/
+bower_components/
+vendor/
+dist/
+build/
+.cache/
+.parcel-cache/
+.sass-cache/
+*.css.map
+*.js.map
+.vercel/
+.netlify/
+.firebase/
+
+# ---------- Logs & fichiers temporaires ----------
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*~
+
+# ---------- Système : Windows ----------
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.stackdump
+
+# ---------- Système : macOS ----------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# ---------- Éditeurs / IDE ----------
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+.history/
+
+# ---------- Outils locaux ----------
+.claude/settings.local.json
